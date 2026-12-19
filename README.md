@@ -174,6 +174,9 @@ The API and Streamlit look for the model in `MODEL_DIR` (default `models/router`
 command from the repo root, and set the variables in **each** terminal: PowerShell's `$env:`
 only applies to the terminal you type it in.
 
+Streamlit Community Cloud installs the serving dependencies from the root `requirements.txt`,
+which installs the project's `serve` extra.
+
 Windows PowerShell:
 ```powershell
 pip install -e ".[serve]"
