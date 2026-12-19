@@ -1,0 +1,107 @@
+[
+  {
+    "run": "runs/baseline",
+    "temperature": 1.039330079621556,
+    "threshold": 0.8602901653016878,
+    "target_precision": 0.95,
+    "val": {
+      "macro_f1": 0.6973331666715197,
+      "auto_coverage": 0.6596,
+      "auto_precision": 0.95
+    },
+    "test": {
+      "n": 50000,
+      "macro_f1": 0.6790519652678761,
+      "accuracy": 0.81654,
+      "nll_raw": 0.60493024368286,
+      "nll_calibrated": 0.601113422369654,
+      "ece_raw": 0.044480426720326996,
+      "ece_calibrated": 0.044330377056376734,
+      "auto_coverage": 0.60232,
+      "auto_precision": 0.922001593837163,
+      "per_class_f1": {
+        "credit_reporting": 0.8864218616567037,
+        "debt_collection": 0.7129072856943085,
+        "mortgage": 0.8782556026650515,
+        "credit_card": 0.7572112577367744,
+        "prepaid_card": 0.5984732824427481,
+        "checking_savings": 0.7887570511573624,
+        "student_loan": 0.7237892496008516,
+        "vehicle_loan": 0.7186678352322524,
+        "money_transfer": 0.7688862346969244,
+        "personal_loan": 0.546236559139785,
+        "debt_management": 0.08996539792387544
+      }
+    }
+  },
+  {
+    "run": "runs/distilbert",
+    "temperature": 1.1525014482158116,
+    "threshold": 0.8341871731944053,
+    "target_precision": 0.95,
+    "val": {
+      "macro_f1": 0.7391308004253493,
+      "auto_coverage": 0.7426,
+      "auto_precision": 0.9500134661998384
+    },
+    "test": {
+      "n": 50000,
+      "macro_f1": 0.7176483216862249,
+      "accuracy": 0.8363,
+      "nll_raw": 0.5148715822265811,
+      "nll_calibrated": 0.499848932423481,
+      "ece_raw": 0.04567537796517422,
+      "ece_calibrated": 0.020631992684464896,
+      "auto_coverage": 0.6847,
+      "auto_precision": 0.932963341609464,
+      "per_class_f1": {
+        "credit_reporting": 0.8987346872985171,
+        "debt_collection": 0.7473843612334802,
+        "mortgage": 0.8917853895119733,
+        "credit_card": 0.7814946619217081,
+        "prepaid_card": 0.6274509803921569,
+        "checking_savings": 0.8148881409621858,
+        "student_loan": 0.7565620174987133,
+        "vehicle_loan": 0.76,
+        "money_transfer": 0.7989020514302225,
+        "personal_loan": 0.6227544910179641,
+        "debt_management": 0.1941747572815534
+      }
+    }
+  },
+  {
+    "run": "runs/modernbert",
+    "temperature": 1.3282182942685348,
+    "threshold": 0.831975505522155,
+    "target_precision": 0.95,
+    "val": {
+      "macro_f1": 0.753851336046673,
+      "auto_coverage": 0.76626,
+      "auto_precision": 0.9500169655208415
+    },
+    "test": {
+      "n": 50000,
+      "macro_f1": 0.7309200562097097,
+      "accuracy": 0.83592,
+      "nll_raw": 0.5496592080129689,
+      "nll_calibrated": 0.5035854689574887,
+      "ece_raw": 0.06789789263874291,
+      "ece_calibrated": 0.026564372119920982,
+      "auto_coverage": 0.69464,
+      "auto_precision": 0.9283369803063457,
+      "per_class_f1": {
+        "credit_reporting": 0.8971524952872308,
+        "debt_collection": 0.725611931777635,
+        "mortgage": 0.8930971288943189,
+        "credit_card": 0.7896315852634105,
+        "prepaid_card": 0.6361185983827493,
+        "checking_savings": 0.8199286846275753,
+        "student_loan": 0.7686759402369913,
+        "vehicle_loan": 0.7498959633791095,
+        "money_transfer": 0.8032023289665211,
+        "personal_loan": 0.6541353383458647,
+        "debt_management": 0.3026706231454006
+      }
+    }
+  }
+]

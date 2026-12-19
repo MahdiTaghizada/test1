@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "complaintrouter"
+version = "0.1.0"
+description = "Route bank customer complaints to the right product team (CFPB data, calibrated transformers, ONNX on CPU)."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+# Data preparation, baseline and evaluation (CPU).
+data = ["pandas>=2.1", "pyarrow>=14", "scikit-learn>=1.4", "scipy>=1.11", "joblib", "matplotlib>=3.8"]
+# GPU training and ONNX export. Install torch first, from the cu128 index (see README).
+train = ["complaintrouter[data]", "transformers>=4.48,<5", "datasets>=2.19", "accelerate>=0.30",
+         "onnx>=1.16", "onnxruntime>=1.18", "tokenizers>=0.19", "psutil"]
+# CPU serving: no torch, no transformers.
+serve = ["onnxruntime>=1.18", "tokenizers>=0.19", "fastapi>=0.110", "uvicorn[standard]>=0.29",
+         "pydantic>=2", "streamlit>=1.35", "requests"]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.setuptools.packages.find]
+include = ["complaintrouter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

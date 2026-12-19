@@ -1,0 +1,26 @@
+# Secrets: the team access file holds the VPN private key and the JupyterLab token.
+docs/README-team3.md
+*.conf
+
+.venv/
+.idea/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.hf_cache/
+
+# Root-anchored: a bare `data/` would also hide the complaintrouter/data/ package.
+/data/
+/runs/
+/logs/
+/models/
+/reports/*
+!/reports/*.md
+!/reports/*.json
+
+# Course documents stay local (team manual, idea submission, access file).
+docs/
+
+# Jupyter autosaves and logs from jobs submitted inside slurm/.
+.ipynb_checkpoints/
+/slurm/logs/

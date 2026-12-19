@@ -1,0 +1,12 @@
+.venv
+.idea
+.git
+data
+runs
+logs
+reports
+docs
+tests
+.hf_cache
+models/**/model_fp32.onnx
+**/__pycache__
